@@ -7,7 +7,7 @@
 
 ## References and Resources
 
-OpenAI. ChatGPT [Large language model]. Retrieved from https://chat.openai.com/ "Lab 5 Participation Exercise" 2025-10-15
+OpenAI. ChatGPT [Large language model]. Retrieved from https://chat.openai.com/ "Lab 6 Participation Exercise" 2025-10-15
 
 ## Verbal Collaboration
 
